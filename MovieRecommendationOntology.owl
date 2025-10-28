@@ -1,0 +1,397 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="urn:absolute:http/"
+     xml:base="urn:absolute:http/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:movies="http://www.movieontology.org/movies#">
+    <owl:Ontology rdf:about="http://www.movieontology.org/movies#"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.movieontology.org/movies#directs -->
+
+    <owl:ObjectProperty rdf:about="http://www.movieontology.org/movies#directs">
+        <owl:inverseOf rdf:resource="http://www.movieontology.org/movies#hasDirector"/>
+        <rdfs:domain rdf:resource="http://www.movieontology.org/movies#Director"/>
+        <rdfs:range rdf:resource="http://www.movieontology.org/movies#Movie"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.movieontology.org/movies#filmedIn -->
+
+    <owl:ObjectProperty rdf:about="http://www.movieontology.org/movies#filmedIn">
+        <rdfs:domain rdf:resource="http://www.movieontology.org/movies#Movie"/>
+        <rdfs:range rdf:resource="http://www.movieontology.org/movies#Country"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.movieontology.org/movies#hasActor -->
+
+    <owl:ObjectProperty rdf:about="http://www.movieontology.org/movies#hasActor">
+        <rdfs:domain rdf:resource="http://www.movieontology.org/movies#Movie"/>
+        <rdfs:range rdf:resource="http://www.movieontology.org/movies#Actor"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.movieontology.org/movies#hasDirector -->
+
+    <owl:ObjectProperty rdf:about="http://www.movieontology.org/movies#hasDirector">
+        <rdfs:domain rdf:resource="http://www.movieontology.org/movies#Movie"/>
+        <rdfs:range rdf:resource="http://www.movieontology.org/movies#Director"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.movieontology.org/movies#hasGenre -->
+
+    <owl:ObjectProperty rdf:about="http://www.movieontology.org/movies#hasGenre">
+        <rdfs:domain rdf:resource="http://www.movieontology.org/movies#Movie"/>
+        <rdfs:range rdf:resource="http://www.movieontology.org/movies#Genre"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.movieontology.org/movies#hasLanguage -->
+
+    <owl:ObjectProperty rdf:about="http://www.movieontology.org/movies#hasLanguage">
+        <rdfs:domain rdf:resource="http://www.movieontology.org/movies#Movie"/>
+        <rdfs:range rdf:resource="http://www.movieontology.org/movies#Language"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.movieontology.org/movies#hasRating -->
+
+    <owl:ObjectProperty rdf:about="http://www.movieontology.org/movies#hasRating">
+        <rdfs:domain rdf:resource="http://www.movieontology.org/movies#Movie"/>
+        <rdfs:range rdf:resource="http://www.movieontology.org/movies#Rating"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.movieontology.org/movies#likesGenre -->
+
+    <owl:ObjectProperty rdf:about="http://www.movieontology.org/movies#likesGenre">
+        <rdfs:domain rdf:resource="http://www.movieontology.org/movies#User"/>
+        <rdfs:range rdf:resource="http://www.movieontology.org/movies#Genre"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.movieontology.org/movies#producedBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.movieontology.org/movies#producedBy">
+        <rdfs:domain rdf:resource="http://www.movieontology.org/movies#Movie"/>
+        <rdfs:range rdf:resource="http://www.movieontology.org/movies#ProductionCompany"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.movieontology.org/movies#ratedBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.movieontology.org/movies#ratedBy">
+        <rdfs:domain rdf:resource="http://www.movieontology.org/movies#Rating"/>
+        <rdfs:range rdf:resource="http://www.movieontology.org/movies#User"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.movieontology.org/movies#languageName -->
+
+    <owl:DatatypeProperty rdf:about="http://www.movieontology.org/movies#languageName">
+        <rdfs:domain rdf:resource="http://www.movieontology.org/movies#Language"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.movieontology.org/movies#movieTitle -->
+
+    <owl:DatatypeProperty rdf:about="http://www.movieontology.org/movies#movieTitle">
+        <rdfs:domain rdf:resource="http://www.movieontology.org/movies#Movie"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.movieontology.org/movies#ratingValue -->
+
+    <owl:DatatypeProperty rdf:about="http://www.movieontology.org/movies#ratingValue">
+        <rdfs:domain rdf:resource="http://www.movieontology.org/movies#Rating"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.movieontology.org/movies#releaseYear -->
+
+    <owl:DatatypeProperty rdf:about="http://www.movieontology.org/movies#releaseYear">
+        <rdfs:domain rdf:resource="http://www.movieontology.org/movies#Movie"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.movieontology.org/movies#userAge -->
+
+    <owl:DatatypeProperty rdf:about="http://www.movieontology.org/movies#userAge">
+        <rdfs:domain rdf:resource="http://www.movieontology.org/movies#User"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.movieontology.org/movies#Actor -->
+
+    <owl:Class rdf:about="http://www.movieontology.org/movies#Actor"/>
+    
+
+
+    <!-- http://www.movieontology.org/movies#Country -->
+
+    <owl:Class rdf:about="http://www.movieontology.org/movies#Country"/>
+    
+
+
+    <!-- http://www.movieontology.org/movies#Director -->
+
+    <owl:Class rdf:about="http://www.movieontology.org/movies#Director"/>
+    
+
+
+    <!-- http://www.movieontology.org/movies#Genre -->
+
+    <owl:Class rdf:about="http://www.movieontology.org/movies#Genre"/>
+    
+
+
+    <!-- http://www.movieontology.org/movies#Language -->
+
+    <owl:Class rdf:about="http://www.movieontology.org/movies#Language"/>
+    
+
+
+    <!-- http://www.movieontology.org/movies#Movie -->
+
+    <owl:Class rdf:about="http://www.movieontology.org/movies#Movie">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.movieontology.org/movies#hasGenre"/>
+                <owl:someValuesFrom rdf:resource="http://www.movieontology.org/movies#Genre"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment>Represents any film entity with attributes like genre, director, and actors.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- http://www.movieontology.org/movies#ProductionCompany -->
+
+    <owl:Class rdf:about="http://www.movieontology.org/movies#ProductionCompany"/>
+    
+
+
+    <!-- http://www.movieontology.org/movies#Rating -->
+
+    <owl:Class rdf:about="http://www.movieontology.org/movies#Rating">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.movieontology.org/movies#ratedBy"/>
+                <owl:someValuesFrom rdf:resource="http://www.movieontology.org/movies#User"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.movieontology.org/movies#ratingValue"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.movieontology.org/movies#User -->
+
+    <owl:Class rdf:about="http://www.movieontology.org/movies#User">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.movieontology.org/movies#likesGenre"/>
+                <owl:someValuesFrom rdf:resource="http://www.movieontology.org/movies#Genre"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.movieontology.org/movies#Action -->
+
+    <owl:NamedIndividual rdf:about="http://www.movieontology.org/movies#Action">
+        <rdf:type rdf:resource="http://www.movieontology.org/movies#Genre"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.movieontology.org/movies#ChristopherNolan -->
+
+    <owl:NamedIndividual rdf:about="http://www.movieontology.org/movies#ChristopherNolan">
+        <rdf:type rdf:resource="http://www.movieontology.org/movies#Director"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.movieontology.org/movies#Drama -->
+
+    <owl:NamedIndividual rdf:about="http://www.movieontology.org/movies#Drama">
+        <rdf:type rdf:resource="http://www.movieontology.org/movies#Genre"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.movieontology.org/movies#English -->
+
+    <owl:NamedIndividual rdf:about="http://www.movieontology.org/movies#English">
+        <rdf:type rdf:resource="http://www.movieontology.org/movies#Language"/>
+        <movies:languageName>English</movies:languageName>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.movieontology.org/movies#Inception -->
+
+    <owl:NamedIndividual rdf:about="http://www.movieontology.org/movies#Inception">
+        <rdf:type rdf:resource="http://www.movieontology.org/movies#Movie"/>
+        <movies:filmedIn rdf:resource="http://www.movieontology.org/movies#USA"/>
+        <movies:hasActor rdf:resource="http://www.movieontology.org/movies#LeonardoDiCaprio"/>
+        <movies:hasDirector rdf:resource="http://www.movieontology.org/movies#ChristopherNolan"/>
+        <movies:hasGenre rdf:resource="http://www.movieontology.org/movies#Action"/>
+        <movies:hasLanguage rdf:resource="http://www.movieontology.org/movies#English"/>
+        <movies:hasRating rdf:resource="http://www.movieontology.org/movies#Rating_1"/>
+        <movies:producedBy rdf:resource="http://www.movieontology.org/movies#WarnerBros"/>
+        <movies:movieTitle>Inception</movies:movieTitle>
+        <movies:releaseYear rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2010</movies:releaseYear>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.movieontology.org/movies#LeonardoDiCaprio -->
+
+    <owl:NamedIndividual rdf:about="http://www.movieontology.org/movies#LeonardoDiCaprio">
+        <rdf:type rdf:resource="http://www.movieontology.org/movies#Actor"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.movieontology.org/movies#Rating_1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.movieontology.org/movies#Rating_1">
+        <rdf:type rdf:resource="http://www.movieontology.org/movies#Rating"/>
+        <movies:ratedBy rdf:resource="http://www.movieontology.org/movies#User_1"/>
+        <movies:ratingValue rdf:datatype="http://www.w3.org/2001/XMLSchema#float">9.0</movies:ratingValue>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.movieontology.org/movies#USA -->
+
+    <owl:NamedIndividual rdf:about="http://www.movieontology.org/movies#USA">
+        <rdf:type rdf:resource="http://www.movieontology.org/movies#Country"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.movieontology.org/movies#User_1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.movieontology.org/movies#User_1">
+        <rdf:type rdf:resource="http://www.movieontology.org/movies#User"/>
+        <movies:likesGenre rdf:resource="http://www.movieontology.org/movies#Action"/>
+        <movies:userAge rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">25</movies:userAge>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.movieontology.org/movies#WarnerBros -->
+
+    <owl:NamedIndividual rdf:about="http://www.movieontology.org/movies#WarnerBros">
+        <rdf:type rdf:resource="http://www.movieontology.org/movies#ProductionCompany"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // General axioms
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.movieontology.org/movies#Actor"/>
+            <rdf:Description rdf:about="http://www.movieontology.org/movies#Country"/>
+            <rdf:Description rdf:about="http://www.movieontology.org/movies#Director"/>
+            <rdf:Description rdf:about="http://www.movieontology.org/movies#Genre"/>
+            <rdf:Description rdf:about="http://www.movieontology.org/movies#Language"/>
+            <rdf:Description rdf:about="http://www.movieontology.org/movies#Movie"/>
+            <rdf:Description rdf:about="http://www.movieontology.org/movies#ProductionCompany"/>
+            <rdf:Description rdf:about="http://www.movieontology.org/movies#Rating"/>
+            <rdf:Description rdf:about="http://www.movieontology.org/movies#User"/>
+        </owl:members>
+    </rdf:Description>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
